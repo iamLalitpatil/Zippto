@@ -1,0 +1,7 @@
+step,issue,rows_affected,fix,rows_before,rows_after
+3,UTC and IST mixed,102224,Add 5h30m to legacy_pos,340249,340249
+4,Inconsistent city spellings,102359,Map to 4 names,340249,340249
+5,Duplicate order_id,3702,Keep one row per order_id,340249,336547
+6,Test orders,900,Remove is_test rows,336547,335647
+7,Refunds as negative rows,10005,Attach to the original order,335647,325642
+8,Cancelled orders,8661,Exclude,325642,316981
